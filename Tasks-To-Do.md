@@ -4,6 +4,6 @@ Data Tidying:
 * Normalization of variables
 *  
 
-Classification  
+Classification:
 * Choose three classification techniques
 * 
