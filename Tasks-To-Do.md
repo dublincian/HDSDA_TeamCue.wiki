@@ -1,7 +1,7 @@
 Unordered list of tasks to be completed  
 
 Data Tidying:
-* Normalization of variables
+* Normalization of quantitive variables (PCA?)
 *  
 
 Classification:
