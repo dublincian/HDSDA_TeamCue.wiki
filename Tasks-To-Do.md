@@ -4,3 +4,4 @@ Unordered list of tasks to be completed
 * Use results of regression model to predict ForestData.test
 * Compare computed dependent variable with actual values
 * Refine regression model to correct for autocorrelation
+* Choose three classification techniques
