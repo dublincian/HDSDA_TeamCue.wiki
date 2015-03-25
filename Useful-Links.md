@@ -9,3 +9,6 @@ http://www.slideshare.net/akrish/forest-cover-type-prediction
 
 description of the dataset  
 http://kdd.ics.uci.edu/databases/covertype/covertype.data.html
+
+project by user 'reckbo' on Github -- worth a read to see his methods
+https://github.com/reckbo/kaggle-forest-cover-type-prediction
