@@ -13,5 +13,5 @@ http://kdd.ics.uci.edu/databases/covertype/covertype.data.html
 project by user 'reckbo' on Github on the same comp -- worth a read to see his methods
 https://github.com/reckbo/kaggle-forest-cover-type-prediction
 
-presentation on by user sania sidiki on prezi.com:
+presentation on by user sania sidiki on prezi.com
 https://prezi.com/tji13dtsgoos/forest-cover-type-prediction/
