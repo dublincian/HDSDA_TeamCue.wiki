@@ -18,3 +18,6 @@ https://prezi.com/tji13dtsgoos/forest-cover-type-prediction/
 
 merging columns with python:
 http://stackoverflow.com/questions/28826478/reading-csv-using-pandas-reassigning-values-1-to-40-for-soil-types-and-1-to-7
+
+Various options for dealing with missing values:
+https://www.utexas.edu/cola/centers/prc/_files/cs/Missing-Data.pdf
