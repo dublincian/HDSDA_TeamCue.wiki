@@ -15,3 +15,6 @@ https://github.com/reckbo/kaggle-forest-cover-type-prediction
 
 presentation on by user sania sidiki on prezi.com
 https://prezi.com/tji13dtsgoos/forest-cover-type-prediction/
+
+merging columns with python
+http://stackoverflow.com/questions/28826478/reading-csv-using-pandas-reassigning-values-1-to-40-for-soil-types-and-1-to-7
