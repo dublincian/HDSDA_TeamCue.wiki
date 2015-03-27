@@ -30,3 +30,12 @@ Further exploration and comparison of the training and test data:
         summary(testresult$Elevation)
         Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
         1859    2818    2999    2965    3164    3858 
+
+
+       describe(trainresult$Elevation)
+       vars     n    mean     sd median trimmed    mad  min  max range skew kurtosis  se
+          1 15120 2749.32 417.68   2752  2746.1 544.11 1863 3849  1986 0.08    -1.08 3.4
+
+       describe(testresult$Elevation)
+       vars      n    mean     sd median trimmed    mad  min  max range  skew kurtosis   se
+          1 565892 2964.98 273.16   2999 2987.77 253.52 1859 3858  1999 -0.82     0.82 0.36
