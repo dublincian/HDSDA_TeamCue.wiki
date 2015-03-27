@@ -13,7 +13,7 @@ def:
 * "trainresult" is the training data after the columns were merged
 * "testresult" is the test data after the columns were merged
 
-## $Elevation - Meters
+## $Elevation - Metres
 
 First I checked the sd of the Elevation:
 * sd(trainresult$Elevation)
