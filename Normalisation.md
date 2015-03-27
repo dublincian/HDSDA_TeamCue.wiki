@@ -2,7 +2,7 @@ Normalisation process:
 
 There are a number of ways to normalise the data for the purposed of machine learning. They depend on how much info we have such as min and max values, population mean and standard deviation. 
 
-As we can calculate the sd from the both test and training data a suggested method for standardising that gives the data Z scores is:
+As we can calculate the sd from both test and training data, a suggested method for standardising that gives the data Z scores is:
 
 X - mean / sd
 
