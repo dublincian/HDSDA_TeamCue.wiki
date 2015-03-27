@@ -12,10 +12,10 @@ def:
 * ""testresult"" is the test data after the columns were merged
 
 First I checked the sd of the Elevation:
-sd(trainresult$Elevation)
+* sd(trainresult$Elevation)
 [1] 417.6782
 
-sd(testresult$Elevation)
+* sd(testresult$Elevation)
 [1] 273.157
 
 
