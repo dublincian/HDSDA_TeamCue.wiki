@@ -20,4 +20,4 @@ First I checked the sd of the Elevation:
 * sd(testresult$Elevation)
 [1] **273.157**
 
-
+This raises the question of why the training data has a much larger sd that the test data.
