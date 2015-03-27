@@ -7,9 +7,9 @@ X - mean / sd
 Upon exploring the standard deviation I checked the train data and the test data. There appears to be a significant difference:
 
 
-def: 
-""trainresult"" is the training data after the columns were merged
-""testresult"" is the test data after the columns were merged
+def:
+* ""trainresult"" is the training data after the columns were merged
+* ""testresult"" is the test data after the columns were merged
 
 First I checked the sd of the Elevation:
 sd(trainresult$Elevation)
