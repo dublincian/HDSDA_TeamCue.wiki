@@ -1,4 +1,4 @@
-Normalisation process:
+# Normalisation process:
 
 There are a number of ways to normalise the data for the purposed of machine learning. They depend on how much info we have such as min and max values, population mean and standard deviation. 
 
@@ -12,6 +12,8 @@ Upon exploring the standard deviation I checked the train data and the test data
 def:
 * "trainresult" is the training data after the columns were merged
 * "testresult" is the test data after the columns were merged
+
+## $Elevation - Meters
 
 First I checked the sd of the Elevation:
 * sd(trainresult$Elevation)
@@ -39,3 +41,5 @@ Further exploration and comparison of the training and test data:
        describe(testresult$Elevation)
        vars      n    mean     sd median trimmed    mad  min  max range  skew kurtosis   se
           1 565892 2964.98 273.16   2999 2987.77 253.52 1859 3858  1999 -0.82     0.82 0.36
+
+It also appears there are no missing values in $Elevation
