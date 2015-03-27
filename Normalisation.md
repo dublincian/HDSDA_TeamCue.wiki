@@ -8,14 +8,14 @@ Upon exploring the standard deviation I checked the train data and the test data
 
 
 def:
-* ""trainresult"" is the training data after the columns were merged
-* ""testresult"" is the test data after the columns were merged
+* "trainresult" is the training data after the columns were merged
+* "testresult" is the test data after the columns were merged
 
 First I checked the sd of the Elevation:
 * sd(trainresult$Elevation)
-[1] 417.6782
+[1] **417.6782**
 
 * sd(testresult$Elevation)
-[1] 273.157
+[1] **273.157**
 
 
