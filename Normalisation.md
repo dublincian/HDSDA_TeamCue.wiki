@@ -20,4 +20,11 @@ First I checked the sd of the Elevation:
 * sd(testresult$Elevation)
 [1] **273.157**
 
-This raises the question of why the training data has a much larger sd that the test data.
+This raises the question of why the training data has a much larger sd that the test data??
+
+Further exploration and comparison of the training and test data:
+
+> summary(train$Elevation)
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+   1863    2376    2752    2749    3104    3849 
+
