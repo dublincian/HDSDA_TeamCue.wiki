@@ -13,11 +13,12 @@ http://kdd.ics.uci.edu/databases/covertype/covertype.data.html
 project by user 'reckbo' on Github on the same comp -- worth a read to see his methods
 https://github.com/reckbo/kaggle-forest-cover-type-prediction
 
-presentation on by user sania sidiki on prezi.com
+presentation on by user sania sidiki on prezi.com:  
 https://prezi.com/tji13dtsgoos/forest-cover-type-prediction/
 
-merging columns with python:
+merging columns with python:  
 http://stackoverflow.com/questions/28826478/reading-csv-using-pandas-reassigning-values-1-to-40-for-soil-types-and-1-to-7
 
-Various options for dealing with missing values:
+Various options for dealing with missing values:  
 https://www.utexas.edu/cola/centers/prc/_files/cs/Missing-Data.pdf
+http://www.stat.columbia.edu/~gelman/arm/missing.pdf
