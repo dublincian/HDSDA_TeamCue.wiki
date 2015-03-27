@@ -24,7 +24,7 @@ This raises the question of why the training data has a much larger sd that the 
 
 Further exploration and comparison of the training and test data:
 
-summary(train$Elevation)
-Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-1863    2376    2752    2749    3104    3849 
+`> summary(train$Elevation)`
+   `Min. 1st Qu.  Median    Mean 3rd Qu.    Max. `
+   `1863    2376    2752    2749    3104    3849 `
 
