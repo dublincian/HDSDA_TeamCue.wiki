@@ -2,7 +2,7 @@ Normalisation process:
 
 A suggested method for normalizing the data is:
 
-`<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mfrac>
     <mrow>
       <mi>X</mi>
@@ -11,7 +11,7 @@ A suggested method for normalizing the data is:
     </mrow>
     <mtext>sd</mtext>
   </mfrac>
-</math>`
+</math>
 
 Upon exploring the standard deviation I checked the train data and the test data. There appears to be a significant difference:
 
