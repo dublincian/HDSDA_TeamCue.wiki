@@ -22,3 +22,6 @@ http://stackoverflow.com/questions/28826478/reading-csv-using-pandas-reassigning
 Various options for dealing with missing values:  
 https://www.utexas.edu/cola/centers/prc/_files/cs/Missing-Data.pdf
 http://www.stat.columbia.edu/~gelman/arm/missing.pdf
+
+Research Papers:
+http://gis.fs.fed.us/rm/ogden/research/publications/downloads/journals/1999_compag_blackard.pdf
